@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- ============================================================
+       STUDIO ESSÊNCIA — Estética e Bem-Estar (DEMONSTRAÇÃO)
+       Site fictício criado pela Andrade Vixtor para apresentação.
+       Para virar site real: trocar nome, logo, fotos e o número
+       de WhatsApp (procure por "PLACEHOLDER" neste arquivo).
+       ============================================================ -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Studio Essência — Estética e Bem-Estar | Arraial do Cabo</title>
+  <meta name="description" content="Tratamentos estéticos personalizados faciais e corporais em Arraial do Cabo — RJ. Agende sua avaliação.">
+
+  <!-- Favicon: monograma circular SE em SVG -->
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo-simbolo.svg">
+
+  <!-- Fonte serifada elegante dos títulos (com fallback serifado) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- ================= CABEÇALHO ================= -->
+  <header class="cabecalho">
+    <a class="marca" href="#inicio" aria-label="Studio Essência — início">
+      <!-- Logo fictícia: monograma circular SE com lótus (SVG inline) -->
+      <span class="marca-simbolo" aria-hidden="true">
+        <svg viewBox="0 0 64 64" role="img">
+          <circle cx="32" cy="32" r="30" fill="none" stroke="currentColor" stroke-width="1.4"/>
+          <circle cx="32" cy="32" r="25.5" fill="none" stroke="currentColor" stroke-width="0.7"/>
+          <text x="32" y="36" text-anchor="middle" font-family="'Playfair Display', Georgia, serif" font-size="17" letter-spacing="1" fill="currentColor">SE</text>
+          <!-- flor de lótus simplificada -->
+          <path d="M32 47c-2.4-2.6-2.4-5.4 0-8 2.4 2.6 2.4 5.4 0 8Z" fill="currentColor" opacity=".85"/>
+          <path d="M25 48c.4-3.4 2.4-5.6 5.6-6.4-.4 3.4-2.4 5.6-5.6 6.4Z" fill="currentColor" opacity=".6"/>
+          <path d="M39 48c-.4-3.4-2.4-5.6-5.6-6.4.4 3.4 2.4 5.6 5.6 6.4Z" fill="currentColor" opacity=".6"/>
+        </svg>
+      </span>
+      <span class="marca-texto">
+        <strong>Studio Essência</strong>
+        <small>Estética e Bem-Estar</small>
+      </span>
+    </a>
+
+    <!-- Botão do menu no celular -->
+    <button class="menu-botao" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="menu" id="menu">
+      <a href="#inicio">Início</a>
+      <a href="#sobre">O studio</a>
+      <a href="#tratamentos">Tratamentos</a>
+      <a href="#como-funciona">Como funciona</a>
+      <!-- PLACEHOLDER WhatsApp: trocar 5500000000000 pelo número real -->
+      <a class="menu-cta" href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20agendar%20minha%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Agendar avaliação</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="inicio">
+      <div class="hero-conteudo revelar">
+        <p class="hero-etiqueta">Estética facial e corporal · Arraial do Cabo — RJ</p>
+        <h1>Transformando<br>sua <em>autoestima</em></h1>
+        <p class="hero-texto">
+          Tratamentos estéticos personalizados, pensados para o seu momento
+          e para a sua pele — com avaliação individual e acompanhamento
+          em cada etapa do protocolo.
+        </p>
+        <div class="hero-botoes">
+          <!-- PLACEHOLDER WhatsApp -->
+          <a class="botao botao-dourado" href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20agendar%20minha%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Agendar minha avaliação</a>
+          <a class="botao botao-contorno" href="#tratamentos">Ver tratamentos</a>
+        </div>
+      </div>
+      <!-- Ornamento decorativo em CSS/SVG (sem imagens externas) -->
+      <div class="hero-ornamento" aria-hidden="true">
+        <svg viewBox="0 0 200 200">
+          <circle cx="100" cy="100" r="92" fill="none" stroke="currentColor" stroke-width="1"/>
+          <circle cx="100" cy="100" r="78" fill="none" stroke="currentColor" stroke-width="0.6"/>
+          <path d="M100 140c-16-18-16-38 0-56 16 18 16 38 0 56Z" fill="currentColor" opacity=".8"/>
+          <path d="M62 146c3-24 17-40 40-46-3 24-17 40-40 46Z" fill="currentColor" opacity=".5"/>
+          <path d="M138 146c-3-24-17-40-40-46 3 24 17 40 40 46Z" fill="currentColor" opacity=".5"/>
+          <path d="M52 158c14 8 30 12 48 12s34-4 48-12" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ================= SOBRE ================= -->
+    <section class="secao sobre" id="sobre">
+      <div class="secao-cabecalho revelar">
+        <p class="etiqueta">O studio</p>
+        <h2>Cuidado que respeita<br>o seu tempo e a sua pele</h2>
+      </div>
+      <div class="sobre-grade">
+        <div class="sobre-texto revelar">
+          <p>
+            No Studio Essência, cada atendimento começa com escuta: entender
+            o que você busca, como a sua pele responde e o que faz sentido
+            para a sua rotina. A partir daí, montamos um protocolo
+            personalizado — sem pacotes genéricos e sem promessas milagrosas.
+          </p>
+          <p>
+            Trabalhamos com tratamentos faciais e corporais voltados para
+            saúde da pele, bem-estar e autoestima, em um ambiente pensado
+            para você relaxar do momento em que entra até a hora de sair.
+          </p>
+        </div>
+        <ul class="sobre-pontos revelar">
+          <li><strong>Avaliação individual</strong><span>Protocolo montado para o seu caso, não para todo mundo.</span></li>
+          <li><strong>Acompanhamento</strong><span>Evolução observada sessão a sessão, com ajustes quando necessário.</span></li>
+          <li><strong>Ambiente acolhedor</strong><span>Atendimento com hora marcada, sem pressa e sem fila.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= TRATAMENTOS ================= -->
+    <section class="secao tratamentos" id="tratamentos">
+      <div class="secao-cabecalho revelar">
+        <p class="etiqueta">Tratamentos</p>
+        <h2>Faciais e corporais,<br>sob medida para você</h2>
+        <p class="secao-sub">
+          Valores e número de sessões são definidos na avaliação, de acordo
+          com o seu objetivo e o estado atual da sua pele.
+        </p>
+      </div>
+
+      <h3 class="grupo-titulo revelar">Tratamentos faciais</h3>
+      <div class="cards">
+        <article class="card revelar">
+          <h4>Limpeza de Pele</h4>
+          <p>Remoção de impurezas e células mortas, desobstrução dos poros e hidratação para devolver o viço natural da pele.</p>
+          <a href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20para%20Limpeza%20de%20Pele." target="_blank" rel="noopener">Agendar avaliação →</a>
+        </article>
+        <article class="card revelar">
+          <h4>Revitalização Facial</h4>
+          <p>Protocolo de nutrição e luminosidade para peles cansadas, opacas ou sensibilizadas pelo sol e pela rotina.</p>
+          <a href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20para%20Revitaliza%C3%A7%C3%A3o%20Facial." target="_blank" rel="noopener">Agendar avaliação →</a>
+        </article>
+        <article class="card revelar">
+          <h4>Peeling de Porcelana</h4>
+          <p>Renovação suave da superfície da pele para uniformizar o tom, suavizar manchas e deixar o toque macio e luminoso.</p>
+          <a href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20para%20Peeling%20de%20Porcelana." target="_blank" rel="noopener">Agendar avaliação →</a>
+        </article>
+        <article class="card revelar">
+          <h4>Peeling Coreano</h4>
+          <p>Técnica de renovação inspirada na rotina de skincare coreana, focada em hidratação profunda e efeito “pele de vidro”.</p>
+          <a href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20para%20Peeling%20Coreano." target="_blank" rel="noopener">Agendar avaliação →</a>
+        </article>
+        <article class="card revelar">
+          <h4>Hidra Gloss</h4>
+          <p>Hidratação intensa dos lábios para recuperar maciez, volume natural e brilho saudável, sem procedimento invasivo.</p>
+          <a href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20para%20Hidra%20Gloss." target="_blank" rel="noopener">Agendar avaliação →</a>
+        </article>
+      </div>
+
+      <h3 class="grupo-titulo revelar">Tratamentos corporais</h3>
+      <div class="cards">
+        <article class="card revelar">
+          <h4>Drenagem Linfática</h4>
+          <p>Manobras suaves que estimulam a circulação e ajudam a reduzir inchaço e retenção de líquidos, com sensação imediata de leveza.</p>
+          <a href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20para%20Drenagem%20Linf%C3%A1tica." target="_blank" rel="noopener">Agendar avaliação →</a>
+        </article>
+        <article class="card revelar">
+          <h4>Massagem Relaxante</h4>
+          <p>Sessão dedicada a aliviar tensões, desacelerar a mente e restaurar o bem-estar do corpo inteiro.</p>
+          <a href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20para%20Massagem%20Relaxante." target="_blank" rel="noopener">Agendar avaliação →</a>
+        </article>
+        <article class="card revelar">
+          <h4>Tratamento para Flacidez</h4>
+          <p>Protocolo voltado a estimular a firmeza e a elasticidade da pele, respeitando o ritmo natural do seu corpo.</p>
+          <a href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20para%20Tratamento%20para%20Flacidez." target="_blank" rel="noopener">Agendar avaliação →</a>
+        </article>
+        <article class="card revelar">
+          <h4>Tratamento para Celulite</h4>
+          <p>Combinação de técnicas para melhorar a textura da pele e a circulação nas regiões mais afetadas.</p>
+          <a href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20para%20Tratamento%20para%20Celulite." target="_blank" rel="noopener">Agendar avaliação →</a>
+        </article>
+        <article class="card revelar">
+          <h4>Tratamento para Gordura Localizada</h4>
+          <p>Protocolo direcionado às áreas que mais incomodam, definido após avaliação e acompanhado sessão a sessão.</p>
+          <a href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20para%20Tratamento%20para%20Gordura%20Localizada." target="_blank" rel="noopener">Agendar avaliação →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= COMO FUNCIONA ================= -->
+    <section class="secao como-funciona" id="como-funciona">
+      <div class="secao-cabecalho revelar">
+        <p class="etiqueta">Como funciona</p>
+        <h2>Do primeiro contato<br>ao resultado</h2>
+      </div>
+      <ol class="passos">
+        <li class="passo revelar">
+          <span class="passo-numero">01</span>
+          <h4>Avaliação</h4>
+          <p>Você agenda pelo WhatsApp e conversamos sobre seus objetivos, sua pele e sua rotina.</p>
+        </li>
+        <li class="passo revelar">
+          <span class="passo-numero">02</span>
+          <h4>Protocolo personalizado</h4>
+          <p>Montamos o plano de tratamento ideal para o seu caso, com sessões e cuidados em casa.</p>
+        </li>
+        <li class="passo revelar">
+          <span class="passo-numero">03</span>
+          <h4>Acompanhamento</h4>
+          <p>A cada sessão, observamos a evolução e ajustamos o protocolo para o melhor resultado.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ================= RESULTADOS E CUIDADO ================= -->
+    <section class="secao resultados">
+      <div class="resultados-caixa revelar">
+        <p class="etiqueta">Resultados e cuidado</p>
+        <h2>Beleza com responsabilidade</h2>
+        <p>
+          Cada pele responde de um jeito — por isso não trabalhamos com
+          promessas de resultado imediato. Trabalhamos com avaliação honesta,
+          técnica adequada e constância: é assim que a autoestima se
+          transforma de verdade, e permanece.
+        </p>
+        <!-- PLACEHOLDER WhatsApp -->
+        <a class="botao botao-dourado" href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20agendar%20minha%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Agendar minha avaliação</a>
+      </div>
+    </section>
+
+    <!-- ================= LOCALIZAÇÃO ================= -->
+    <section class="secao localizacao" id="contato">
+      <div class="secao-cabecalho revelar">
+        <p class="etiqueta">Onde estamos</p>
+        <h2>Arraial do Cabo — RJ</h2>
+        <p class="secao-sub">
+          Atendimento com hora marcada. Chame no WhatsApp para agendar sua
+          avaliação e receber todas as informações de endereço e horários.
+        </p>
+      </div>
+      <!-- PLACEHOLDER WhatsApp -->
+      <a class="botao botao-dourado revelar" href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20agendar%20minha%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+    </section>
+  </main>
+
+  <!-- ================= RODAPÉ ================= -->
+  <footer class="rodape">
+    <p class="rodape-marca">Studio Essência · Estética e Bem-Estar</p>
+    <p>Arraial do Cabo — RJ · Atendimento com hora marcada</p>
+    <p class="rodape-credito">Demonstração criada pela Andrade Vixtor</p>
+  </footer>
+
+  <!-- Botão flutuante de WhatsApp (PLACEHOLDER: trocar o número) -->
+  <a class="whatsapp-flutuante" href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20agendar%20minha%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener" aria-label="Agendar avaliação pelo WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3Z"/></svg>
+  </a>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

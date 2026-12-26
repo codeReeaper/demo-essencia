@@ -1,0 +1,264 @@
+/* ============================================================
+   STUDIO ESSÊNCIA — folha de estilos (demonstração)
+   Identidade: bege/creme + dourado, serifada elegante.
+   Mobile-first: os estilos base são do celular; telas maiores
+   são ajustadas nas media queries no fim do arquivo.
+   ============================================================ */
+
+/* ---------- 1. Variáveis da identidade ---------- */
+:root {
+  --bege: #F5EFE6;          /* fundo principal */
+  --bege-claro: #FBF7F0;    /* fundo de cards/seções claras */
+  --bege-escuro: #EADFCB;   /* detalhes e bordas suaves */
+  --dourado: #B08D57;       /* cor de destaque */
+  --dourado-escuro: #8F6F3F;
+  --marrom: #3E2F23;        /* texto principal */
+  --marrom-suave: #6E5B4A;  /* texto secundário */
+  --branco: #FFFFFF;
+  --fonte-titulo: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --fonte-texto: 'Jost', 'Segoe UI', Arial, sans-serif;
+  --raio: 18px;
+  --sombra: 0 10px 30px rgba(62, 47, 35, .08);
+}
+
+/* ---------- 2. Base ---------- */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--fonte-texto);
+  background: var(--bege);
+  color: var(--marrom);
+  line-height: 1.65;
+  font-weight: 300;
+}
+h1, h2, h3, h4 { font-family: var(--fonte-titulo); font-weight: 600; line-height: 1.15; }
+a { color: inherit; text-decoration: none; }
+img, svg { display: block; }
+
+/* Etiqueta pequena em caixa alta acima dos títulos */
+.etiqueta {
+  text-transform: uppercase;
+  letter-spacing: .35em;
+  font-size: .72rem;
+  font-weight: 500;
+  color: var(--dourado-escuro);
+  margin-bottom: 1rem;
+}
+
+/* ---------- 3. Botões ---------- */
+.botao {
+  display: inline-block;
+  padding: .95rem 2rem;
+  border-radius: 999px;
+  font-weight: 500;
+  letter-spacing: .04em;
+  transition: transform .25s ease, background .25s ease, color .25s ease;
+}
+.botao:hover { transform: translateY(-2px); }
+.botao-dourado { background: var(--dourado); color: var(--branco); box-shadow: 0 12px 24px rgba(176, 141, 87, .35); }
+.botao-dourado:hover { background: var(--dourado-escuro); }
+.botao-contorno { border: 1px solid var(--dourado); color: var(--dourado-escuro); background: transparent; }
+.botao-contorno:hover { background: rgba(176, 141, 87, .12); }
+
+/* ---------- 4. Cabeçalho ---------- */
+.cabecalho {
+  position: sticky; top: 0; z-index: 50;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: .8rem 1.25rem;
+  background: rgba(245, 239, 230, .92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--bege-escuro);
+}
+.marca { display: flex; align-items: center; gap: .7rem; }
+.marca-simbolo { width: 46px; height: 46px; color: var(--dourado); }
+.marca-simbolo svg { width: 100%; height: 100%; }
+.marca-texto { display: flex; flex-direction: column; line-height: 1.1; }
+.marca-texto strong { font-family: var(--fonte-titulo); font-size: 1.15rem; font-weight: 600; }
+.marca-texto small { text-transform: uppercase; letter-spacing: .28em; font-size: .58rem; color: var(--dourado-escuro); }
+
+/* Botão hambúrguer (só no celular) */
+.menu-botao {
+  background: none; border: none; cursor: pointer;
+  display: flex; flex-direction: column; gap: 5px; padding: .5rem;
+}
+.menu-botao span { width: 24px; height: 2px; background: var(--marrom); transition: .3s; }
+
+/* Menu mobile: painel que abre abaixo do cabeçalho */
+.menu {
+  position: absolute; top: 100%; left: 0; right: 0;
+  display: none; flex-direction: column; gap: .25rem;
+  padding: 1rem 1.25rem 1.5rem;
+  background: var(--bege-claro);
+  border-bottom: 1px solid var(--bege-escuro);
+}
+.menu.aberto { display: flex; }
+.menu a { padding: .6rem 0; font-weight: 400; letter-spacing: .03em; }
+.menu a:hover { color: var(--dourado-escuro); }
+.menu-cta {
+  margin-top: .5rem; text-align: center;
+  background: var(--dourado); color: var(--branco) !important;
+  border-radius: 999px; padding: .8rem 1.4rem !important; font-weight: 500;
+}
+
+/* ---------- 5. Hero ---------- */
+.hero {
+  position: relative; overflow: hidden;
+  padding: 4.5rem 1.25rem 4rem;
+  background:
+    radial-gradient(ellipse 80% 55% at 85% 0%, rgba(176, 141, 87, .22), transparent 60%),
+    radial-gradient(ellipse 60% 45% at 0% 100%, rgba(234, 223, 203, .9), transparent 65%),
+    linear-gradient(160deg, var(--bege-claro), var(--bege) 55%, var(--bege-escuro));
+  text-align: center;
+}
+.hero-conteudo { position: relative; z-index: 2; max-width: 720px; margin: 0 auto; }
+.hero-etiqueta {
+  text-transform: uppercase; letter-spacing: .35em;
+  font-size: .7rem; font-weight: 500; color: var(--dourado-escuro);
+  margin-bottom: 1.4rem;
+}
+.hero h1 { font-size: clamp(2.6rem, 9vw, 4.6rem); font-weight: 500; }
+.hero h1 em { font-style: italic; color: var(--dourado-escuro); }
+.hero-texto { margin: 1.5rem auto 2.2rem; max-width: 560px; font-size: 1.08rem; color: var(--marrom-suave); }
+.hero-botoes { display: flex; flex-wrap: wrap; gap: .9rem; justify-content: center; }
+
+/* Lótus decorativo atrás do hero */
+.hero-ornamento {
+  position: absolute; z-index: 1;
+  width: 340px; height: 340px;
+  right: -110px; bottom: -90px;
+  color: var(--dourado); opacity: .28;
+  pointer-events: none;
+}
+
+/* ---------- 6. Seções genéricas ---------- */
+.secao { padding: 4.5rem 1.25rem; max-width: 1120px; margin: 0 auto; }
+.secao-cabecalho { text-align: center; margin-bottom: 3rem; }
+.secao-cabecalho h2 { font-size: clamp(1.9rem, 6vw, 2.8rem); font-weight: 500; }
+.secao-sub { margin: 1.1rem auto 0; max-width: 560px; color: var(--marrom-suave); }
+
+/* ---------- 7. Sobre ---------- */
+.sobre-grade { display: grid; gap: 2.5rem; }
+.sobre-texto p { margin-bottom: 1.2rem; color: var(--marrom-suave); font-size: 1.05rem; }
+.sobre-pontos { list-style: none; display: grid; gap: 1rem; }
+.sobre-pontos li {
+  background: var(--bege-claro);
+  border: 1px solid var(--bege-escuro);
+  border-radius: var(--raio);
+  padding: 1.3rem 1.5rem;
+  box-shadow: var(--sombra);
+}
+.sobre-pontos strong { display: block; font-family: var(--fonte-titulo); font-size: 1.1rem; margin-bottom: .3rem; }
+.sobre-pontos span { color: var(--marrom-suave); font-size: .95rem; }
+
+/* ---------- 8. Tratamentos ---------- */
+.grupo-titulo {
+  text-align: center; font-size: 1.5rem; font-weight: 500;
+  margin: 2.8rem 0 1.6rem; color: var(--dourado-escuro);
+}
+.grupo-titulo::after {
+  content: ""; display: block; width: 56px; height: 1px;
+  background: var(--dourado); margin: .8rem auto 0;
+}
+.cards { display: grid; gap: 1.2rem; }
+.card {
+  background: var(--bege-claro);
+  border: 1px solid var(--bege-escuro);
+  border-radius: var(--raio);
+  padding: 1.8rem 1.6rem;
+  box-shadow: var(--sombra);
+  display: flex; flex-direction: column;
+  transition: transform .3s ease, border-color .3s ease;
+}
+.card:hover { transform: translateY(-4px); border-color: var(--dourado); }
+.card h4 { font-size: 1.3rem; margin-bottom: .7rem; }
+.card p { color: var(--marrom-suave); font-size: .98rem; flex: 1; }
+.card a {
+  margin-top: 1.3rem; font-weight: 500; letter-spacing: .03em;
+  color: var(--dourado-escuro);
+}
+.card a:hover { color: var(--dourado); }
+
+/* ---------- 9. Como funciona ---------- */
+.passos { list-style: none; display: grid; gap: 1.2rem; }
+.passo {
+  text-align: center; padding: 2.2rem 1.6rem;
+  background: linear-gradient(170deg, var(--bege-claro), var(--bege));
+  border: 1px solid var(--bege-escuro);
+  border-radius: var(--raio);
+}
+.passo-numero {
+  font-family: var(--fonte-titulo); font-size: 2rem; font-style: italic;
+  color: var(--dourado); display: block; margin-bottom: .8rem;
+}
+.passo h4 { font-size: 1.25rem; margin-bottom: .6rem; }
+.passo p { color: var(--marrom-suave); font-size: .98rem; }
+
+/* ---------- 10. Resultados e cuidado ---------- */
+.resultados-caixa {
+  text-align: center;
+  padding: 3.2rem 1.8rem;
+  border-radius: calc(var(--raio) + 8px);
+  background:
+    radial-gradient(ellipse 70% 90% at 50% 0%, rgba(176, 141, 87, .25), transparent 65%),
+    linear-gradient(165deg, #4A3828, var(--marrom));
+  color: var(--bege);
+}
+.resultados-caixa .etiqueta { color: #D8BE93; }
+.resultados-caixa h2 { font-size: clamp(1.8rem, 5.5vw, 2.6rem); font-weight: 500; margin-bottom: 1.2rem; }
+.resultados-caixa p { max-width: 600px; margin: 0 auto 2rem; color: rgba(245, 239, 230, .85); }
+
+/* ---------- 11. Localização ---------- */
+.localizacao { text-align: center; padding-bottom: 5rem; }
+
+/* ---------- 12. Rodapé ---------- */
+.rodape {
+  text-align: center; padding: 2.8rem 1.25rem 6.5rem;
+  border-top: 1px solid var(--bege-escuro);
+  background: var(--bege-claro);
+  color: var(--marrom-suave); font-size: .92rem;
+}
+.rodape-marca { font-family: var(--fonte-titulo); font-size: 1.15rem; color: var(--marrom); margin-bottom: .4rem; }
+.rodape-credito { margin-top: 1.4rem; font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; color: var(--dourado-escuro); }
+
+/* ---------- 13. Botão flutuante de WhatsApp ---------- */
+.whatsapp-flutuante {
+  position: fixed; right: 1.1rem; bottom: 1.1rem; z-index: 60;
+  width: 58px; height: 58px; border-radius: 50%;
+  background: #25D366; color: var(--branco);
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 12px 26px rgba(37, 211, 102, .4);
+  transition: transform .25s ease;
+}
+.whatsapp-flutuante:hover { transform: scale(1.07); }
+.whatsapp-flutuante svg { width: 30px; height: 30px; }
+
+/* ---------- 14. Animação leve de entrada ---------- */
+/* Elementos com .revelar surgem suaves ao entrar na tela.
+   O JavaScript adiciona .visivel; sem JS, tudo aparece normal. */
+.js .revelar { opacity: 0; transform: translateY(22px); transition: opacity .7s ease, transform .7s ease; }
+.js .revelar.visivel { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .js .revelar { opacity: 1; transform: none; transition: none; }
+  html { scroll-behavior: auto; }
+}
+
+/* ---------- 15. Telas maiores (tablet/desktop) ---------- */
+@media (min-width: 760px) {
+  .cabecalho { padding: .9rem 2.5rem; }
+  .menu-botao { display: none; }
+  .menu {
+    position: static; display: flex; flex-direction: row; align-items: center;
+    gap: 1.8rem; padding: 0; background: none; border: none;
+  }
+  .menu a { padding: 0; }
+  .menu-cta { margin-top: 0; }
+  .hero { padding: 7rem 2rem 6rem; }
+  .hero-ornamento { width: 480px; height: 480px; right: -60px; bottom: -140px; }
+  .secao { padding: 6rem 2rem; }
+  .sobre-grade { grid-template-columns: 1.1fr .9fr; align-items: start; }
+  .cards { grid-template-columns: repeat(2, 1fr); }
+  .passos { grid-template-columns: repeat(3, 1fr); }
+}
+@media (min-width: 1024px) {
+  .cards { grid-template-columns: repeat(3, 1fr); }
+}
